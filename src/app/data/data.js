@@ -131,6 +131,7 @@ export const categories = [
   { id: "stories",  label: "Success Stories",  icon: "⭐", color: "from-yellow-500 to-amber-400",   tagBg: "bg-yellow-500" },
 ];
 
+
 export const posts = [
   {
     id: 1,
@@ -142,7 +143,7 @@ export const posts = [
     readTime: "8 min read",
     featured: true,
     tag: "IIT JEE",
-    image: "/crackiit.png",
+    image: "/crackiits.png",
     color: "from-emerald-500 to-teal-500",
     tagBg: "bg-emerald-500",
   },

@@ -242,7 +242,7 @@ export default function Page() {
         </div>
         
 
-        <div className="max-w-7xl  px-16">
+        <div className="max-w-7xl px-7 sm:px-8 md:px-12 lg:px-16">
           <div className="max-w-3xl">
             <div
               className="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-500/30 text-amber-400 text-xs font-semibold px-4 py-2 rounded-full mb-6 tracking-widest uppercase"

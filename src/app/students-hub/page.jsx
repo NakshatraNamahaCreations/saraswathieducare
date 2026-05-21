@@ -194,7 +194,7 @@ export default function Page() {
           <div><div className="font-semibold">Exam Deadlines 2026</div><div className="text-white/80 text-xs">All in one place</div></div>
         </div>
 
-        <div className="max-w-7xl  px-16">
+        <div className="max-w-7xl px-7 sm:px-8 md:px-12 lg:px-16">
           <div className="max-w-3xl">
             <div
               className="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-500/30 text-amber-400 text-xs font-semibold px-4 py-2 rounded-full mb-6 tracking-widest uppercase"
@@ -220,25 +220,6 @@ export default function Page() {
               Previous year papers, formula sheets, NCERT revision notes, practice questions and the 2026 exam deadline calendar — all free from Saraswati Educare for Thane students.
             </p>
 
-           
-            <div
-              className="flex items-center gap-3 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-5 py-3 max-w-xl"
-              style={{ animation: "fadeIn 0.9s ease 0.7s both" }}
-            >
-              <svg className="w-4 h-4 text-white/50 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-              </svg>
-              <input
-                type="text"
-                placeholder="Search resources — formula sheet, PYQ, notes..."
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                className="search-input bg-transparent text-white placeholder-white/40 text-sm flex-1 border-0"
-              />
-              {searchQuery && (
-                <button onClick={() => setSearchQuery("")} className="text-white/50 hover:text-white text-lg leading-none">×</button>
-              )}
-            </div>
           </div>
         </div>
       </section>
@@ -386,7 +367,6 @@ export default function Page() {
       <section className="py-20 bg-gray-950 relative overflow-hidden">
         <div className="absolute top-0 left-1/4 w-96 h-96 bg-amber-500/5 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-0 right-1/4 w-80 h-80 bg-blue-500/5 rounded-full blur-3xl pointer-events-none" />
-
         <div className="max-w-4xl mx-auto px-6 relative z-10">
           <AnimatedSection>
             <div className="text-center mb-14">

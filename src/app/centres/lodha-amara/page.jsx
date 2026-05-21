@@ -167,7 +167,7 @@ export default function Page() {
           <div><div className="font-semibold">Free Demo Class</div><div className="text-white/80 text-xs">No commitment required</div></div>
         </div>
 
-        <div className="max-w-7xl  px-16">
+        <div className="max-w-7xl px-7 sm:px-8 md:px-12 lg:px-16">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-500/30 text-amber-400 text-xs font-semibold px-4 py-2 rounded-full mb-6 tracking-widest uppercase"
               style={{ animation: "fadeIn 0.8s ease 0.2s both" }}>
@@ -240,7 +240,7 @@ export default function Page() {
                   { icon: "🕐", label: "Sunday",     val: "9:00 AM – 1:00 PM" },
                 ].map((row, i) => (
                   <div key={i} className="flex items-start gap-4 bg-gray-50 rounded-xl px-5 py-3.5 border border-gray-100">
-                    <span className="text-lg mt-0.5 shrink-0">{row.icon}</span>
+                    {/* <span className="text-lg mt-0.5 shrink-0">{row.icon}</span> */}
                     <div>
                       <div className="text-xs text-gray-400 font-medium uppercase tracking-wide mb-0.5">{row.label}</div>
                       <div className="text-gray-800 font-medium text-sm">{row.val}</div>
@@ -331,7 +331,7 @@ export default function Page() {
             <div className="flex flex-wrap gap-3 justify-center">
               {centre.nearbyAreas.map((area, i) => (
                 <span key={i} className={`${centre.bgLight} ${centre.borderLight} border ${centre.textAccent} font-semibold text-sm px-4 py-2 rounded-full`}>
-                  📍 {area}
+                   {area}
                 </span>
               ))}
             </div>
@@ -444,7 +444,7 @@ export default function Page() {
                     </div>
                   </div>
                   <button type="submit" className="shine-btn w-full gold-gradient text-white font-bold py-4 rounded-xl mt-5 text-base shadow-xl shadow-amber-300/30 hover:scale-[1.02] transition-transform duration-200">
-                    📅 Book My Free Demo at {centre.name} →
+                     Book My Free Demo at {centre.name} →
                   </button>
                   <p className="text-center text-gray-400 text-xs mt-3">No fees. No commitment. 2-hour response guaranteed.</p>
                 </form>

@@ -56,7 +56,7 @@ function CardImage({ src, alt, color, tagBg, tag, readTime, height = "h-48", emo
         </div>
       )}
 
-   
+
       <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
 
       {/* bottom badges */}
@@ -127,7 +127,7 @@ export default function Page() {
         .line-clamp-3 { display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden; }
       `}</style>
 
-   
+
       <section
         className="min-h-[65vh] flex items-center relative overflow-hidden pt-24 pb-32"
         style={{ background: "linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #0f172a 100%)" }}
@@ -135,13 +135,7 @@ export default function Page() {
         <div className="absolute top-10 right-20 w-80 h-80 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
         <div className="absolute bottom-20 left-10 w-64 h-64 bg-blue-500/8 rounded-full blur-3xl pointer-events-none" />
 
-        <div className=" absolute top-36 right-16 hidden lg:flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl px-4 py-3 text-white text-sm shadow-xl">
 
-          <div>
-            <div className="font-semibold">15 Posts / Month</div>
-            <div className="text-white/60 text-xs">Faculty-reviewed content</div>
-          </div>
-        </div>
         <div className="absolute bottom-44 right-28 hidden lg:flex items-center gap-2 bg-amber-500/90 rounded-2xl px-4 py-3 text-white text-sm shadow-xl" style={{ animationDelay: "1.5s" }}>
 
           <div>
@@ -150,7 +144,7 @@ export default function Page() {
           </div>
         </div>
 
-        <div className="max-w-7xl px-16">
+        <div className="max-w-7xl px-7 sm:px-8 md:px-12 lg:px-16">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-500/30 text-amber-400 text-xs font-semibold px-4 py-2 rounded-full mb-6 tracking-widest uppercase"
               style={{ animation: "fadeIn 0.8s ease 0.2s both" }}>
@@ -163,29 +157,12 @@ export default function Page() {
             <p className="text-white text-md leading-relaxed max-w-2xl"
               style={{ animation: "fadeIn 0.9s ease 0.5s both" }}>
               JEE preparation, NEET tips, MHT-CET strategy, board exam guides and parent resources — written by faculty who have been coaching Thane students since 2002.
-            </p>
-
-            <div className="mt-8 flex items-center gap-3 bg-white/10 backdrop-blur-md border border-white/20 rounded-full px-5 py-3 max-w-xl"
-              style={{ animation: "fadeIn 0.9s ease 0.7s both" }}>
-              <svg className="w-4 h-4 text-white/50 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
-              </svg>
-              <input
-                type="text"
-                placeholder="Search articles — JEE, NEET, MHT-CET..."
-                value={searchQuery}
-                onChange={(e) => { setSearchQuery(e.target.value); setVisibleCount(9); }}
-                className="bg-transparent text-white placeholder-white/40 text-sm flex-1 search-input border-0"
-              />
-              {searchQuery && (
-                <button onClick={() => setSearchQuery("")} className="text-white/50 hover:text-white text-lg leading-none">×</button>
-              )}
-            </div>
+            </p>           
           </div>
         </div>
       </section>
 
-     
+
       {activeCategory === "all" && searchQuery === "" && (
         <section className="py-20 bg-white">
           <div className="max-w-7xl mx-auto px-6">
@@ -202,70 +179,74 @@ export default function Page() {
               </div>
             </AnimatedSection>
 
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
 
-            
-              <AnimatedSection delay={0} className="lg:col-span-2">
-                <div className="card-hover bg-white rounded-3xl border border-gray-100 shadow-lg overflow-hidden h-full group cursor-pointer flex flex-col">
-                  <CardImage
-                    src={featuredPosts[0]?.image}
-                    alt={featuredPosts[0]?.title}
-                    color={featuredPosts[0]?.color}
-                    tagBg={featuredPosts[0]?.tagBg}
-                    tag={featuredPosts[0]?.tag}
-                    height="h-64"
-                    emoji={catEmoji(featuredPosts[0]?.cat)}
-                  />
-                  <div className="p-7 flex flex-col flex-1">
-                    <h3 className="font-display text-xl lg:text-2xl text-gray-900 font-bold mb-3 leading-snug group-hover:text-amber-600 transition-colors duration-200 line-clamp-2">
-                      {featuredPosts[0]?.title}
-                    </h3>
-                    <p className="text-gray-500 text-sm leading-relaxed mb-5 line-clamp-3 flex-1">{featuredPosts[0]?.excerpt}</p>
-                    <div className="flex items-center justify-between text-xs text-gray-400">
-                      <span>✍️ {featuredPosts[0]?.author}</span>
-                      <div className="flex items-center gap-3">
-                        <span>📅 {featuredPosts[0]?.date}</span>
-                        <span>⏱ {featuredPosts[0]?.readTime}</span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </AnimatedSection>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              {featuredPosts.slice(0, 3).map((post, i) => (
+                <AnimatedSection key={post.id} delay={i * 0.06}>
 
-            
-              <div className="flex flex-col gap-6">
-                {featuredPosts.slice(1).map((post, i) => (
-                  <AnimatedSection key={post.id} delay={0.1 + i * 0.08}>
-                    <div className="card-hover bg-white rounded-2xl border border-gray-100 shadow-md overflow-hidden group cursor-pointer flex flex-col h-full">
-                      <CardImage
+                  <div className="card-hover bg-white rounded-2xl border border-gray-100 shadow-sm overflow-hidden cursor-pointer group h-full flex flex-col transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl">
+
+
+                    <div className="relative h-56 bg-gray-100 flex items-center justify-center overflow-hidden">
+                      <img
                         src={post.image}
                         alt={post.title}
-                        color={post.color}
-                        tagBg={post.tagBg}
-                        tag={post.tag}
-                        height="h-40"
-                        emoji={catEmoji(post.cat)}
+                        className="w-full h-full object-contain transition-transform duration-700 group-hover:scale-105"
                       />
-                      <div className="p-5 flex flex-col flex-1">
-                        <h3 className="font-semibold text-gray-900 text-sm leading-snug mb-2 group-hover:text-amber-600 transition-colors duration-200 line-clamp-2 flex-1">
-                          {post.title}
-                        </h3>
-                        <div className="flex items-center gap-3 text-xs text-gray-400 mt-auto">
-                          <span>{post.date}</span>
-                          <span>·</span>
-                          <span>{post.readTime}</span>
-                        </div>
+
+
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-black/5  to-transparent pointer-events-none" />
+
+
+                      <div className="absolute top-4 left-4 z-10">
+                        <span className="px-3 py-1 rounded-full bg-white/90 backdrop-blur text-xs font-medium text-gray-800 shadow-sm">
+                          {post.tag}
+                        </span>
+                      </div>
+
+
+                      <div className="absolute bottom-4 right-4 z-10">
+                        <span className="px-3 py-1 rounded-full bg-black/60 backdrop-blur text-white text-xs border border-white/10">
+                          {post.readTime}
+                        </span>
                       </div>
                     </div>
-                  </AnimatedSection>
-                ))}
-              </div>
+
+
+                    <div className="p-6 flex flex-col flex-1">
+
+
+                      <h3 className="font-semibold text-xl text-gray-900 leading-snug mb-3 group-hover:text-amber-600 transition-colors duration-300 line-clamp-2">
+                        {post.title}
+                      </h3>
+
+
+                      <p className="text-gray-500 text-sm leading-relaxed mb-5 line-clamp-3 flex-1">
+                        {post.excerpt}
+                      </p>
+
+
+                      <div className="pt-4 border-t border-gray-100 flex items-center justify-between text-xs text-gray-400">
+
+                        <span className="truncate max-w-[60%] font-medium">
+                          ✍️ {post.author.split(",")[0]}
+                        </span>
+
+                        <span>{post.date}</span>
+                      </div>
+                    </div>
+
+                  </div>
+
+                </AnimatedSection>
+              ))}
             </div>
+
           </div>
         </section>
       )}
 
-     
+
       <section className={`py-20 ${activeCategory === "all" && searchQuery === "" ? "bg-gray-50" : "bg-white"}`}>
         <div className="max-w-7xl mx-auto px-6">
           <AnimatedSection>
@@ -286,18 +267,17 @@ export default function Page() {
             </div>
           </AnimatedSection>
 
-        
+
           <AnimatedSection delay={0.05}>
             <div className="tab-scroll flex overflow-x-auto gap-3 pb-4 mb-10">
               {categories.map((cat) => (
                 <button
                   key={cat.id}
                   onClick={() => { setActiveCategory(cat.id); setVisibleCount(9); }}
-                  className={`shrink-0 flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold border transition-all duration-200 ${
-                    activeCategory === cat.id
-                      ? `${cat.tagBg} text-white border-transparent shadow-lg scale-105`
-                      : "bg-white text-gray-600 border-gray-200 hover:border-gray-300 hover:text-gray-900"
-                  }`}
+                  className={`shrink-0 flex items-center gap-2 px-5 py-2.5 rounded-full text-sm font-semibold border transition-all duration-200 ${activeCategory === cat.id
+                    ? `${cat.tagBg} text-white border-transparent shadow-lg scale-105`
+                    : "bg-white text-gray-600 border-gray-200 hover:border-gray-300 hover:text-gray-900"
+                    }`}
                 >
                   <span>{cat.icon}</span>
                   <span>{cat.label}</span>
@@ -306,7 +286,7 @@ export default function Page() {
             </div>
           </AnimatedSection>
 
-        
+
           {visiblePosts.length > 0 ? (
             <>
               <div key={activeCategory + searchQuery} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 posts-grid">
@@ -324,7 +304,7 @@ export default function Page() {
                         emoji={catEmoji(post.cat)}
                       />
 
-                     
+
                       <div className="p-6 flex flex-col flex-1">
                         <h3 className="font-semibold text-gray-900 leading-snug mb-3 group-hover:text-amber-600 transition-colors duration-200 line-clamp-2">
                           {post.title}
@@ -372,7 +352,7 @@ export default function Page() {
         </div>
       </section>
 
-     
+
       <section className="py-20 bg-gray-950 relative overflow-hidden">
         <div className="absolute inset-0 pointer-events-none">
           <div className="absolute top-0 left-1/3 w-96 h-96 bg-amber-500/5 rounded-full blur-3xl" />
@@ -404,7 +384,7 @@ export default function Page() {
         </div>
       </section>
 
-     
+
       <section className="py-8 bg-amber-500 overflow-hidden">
         <div className="marquee-track whitespace-nowrap">
           {[...centres, ...centres, ...centres, ...centres].map((c, i) => (
@@ -416,7 +396,7 @@ export default function Page() {
         </div>
       </section>
 
-     
+
       <section className="py-20 relative overflow-hidden">
         <div className="absolute inset-0 gold-gradient opacity-95" />
         <div className="absolute inset-0 pointer-events-none">
@@ -436,10 +416,10 @@ export default function Page() {
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="#" className="shine-btn bg-white text-amber-600 font-bold px-8 py-4 rounded-full shadow-2xl hover:scale-105 transition-transform duration-200 text-base">
-                 Book Your Free Demo
+                Book Your Free Demo
               </a>
               <a href="#" className="bg-white/15 border-2 border-white text-white font-bold px-8 py-4 rounded-full hover:bg-white/25 transition-all duration-200 text-base">
-                 WhatsApp Us
+                WhatsApp Us
               </a>
             </div>
           </AnimatedSection>

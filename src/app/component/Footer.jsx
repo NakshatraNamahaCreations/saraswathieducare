@@ -159,7 +159,7 @@ export default function Footer() {
                 </div>
               </a>
 
-              <div className="p-3 sm:p-4 rounded-xl bg-white/5 border border-white/10 text-sm">
+              {/* <div className="p-3 sm:p-4 rounded-xl bg-white/5 border border-white/10 text-sm">
                 <div className="text-gray-400 text-[11px] sm:text-xs mb-2">  🕐 Hours</div>
                 <div className="flex justify-between items-center text-[12px] sm:text-xs py-1">
                   <span className="text-white">Mon-Sat</span>
@@ -169,7 +169,7 @@ export default function Footer() {
                   <span className="text-white">Sun</span>
                   <span>9 AM - 1 PM</span>
                 </div>
-              </div>
+              </div> */}
             </div>
           </div>
         </div>
@@ -180,7 +180,7 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto px-6 py-8">
         <div className="flex flex-wrap gap-2 items-center">
           <span className="text-xs text-gray-500 font-bold uppercase tracking-widest">
-            📍 Our Centres
+             Our Centres
           </span>
 
           {centres.map((c, i) => (

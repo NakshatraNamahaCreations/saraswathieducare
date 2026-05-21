@@ -120,7 +120,7 @@ export default function Page() {
           </div>
         </div>
 
-        <div className="max-w-7xl  px-16">
+        <div className="max-w-7xl px-7 sm:px-8 md:px-12 lg:px-16">
           <div className="max-w-3xl">
             <div
               className="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-500/30 text-amber-400 text-xs font-semibold px-4 py-2 rounded-full mb-6 tracking-widest uppercase"
@@ -324,7 +324,7 @@ export default function Page() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {values.map((v, i) => (
               <AnimatedSection key={i} delay={i * 0.08}>
-                <div className={` bg-white rounded-2xl p-7 border border-gray-100 hover:border-amber-400 shadow-sm hover:shadow-xl transition-all duration-300 h-full ${i === 4 ? "lg:col-start-2" : ""}`}>
+                <div className={` bg-white rounded-2xl p-7 border border-gray-100 hover:border-amber-400 shadow-sm hover:shadow-xl transition-all  h-full ${i === 4 ? "lg:col-start-2" : ""}`}>
                   <div className="w-12 h-12 bg-amber-50 rounded-xl flex items-center justify-center text-2xl mb-5">
                     {v.icon}
                   </div>

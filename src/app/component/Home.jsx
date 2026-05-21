@@ -82,8 +82,6 @@ export default function Home() {
   return (
     <div className=" bg-white text-gray-900 overflow-x-hidden">
       <style>{`
-        
-      
         .hero-bg {
           background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 50%, #0f172a 100%);
         }
@@ -302,7 +300,7 @@ export default function Home() {
                   <div className="font-display text-2xl font-bold text-gray-900 mb-1">{t.score}</div>
                   <div className="text-gray-400 text-sm mb-4">{t.year}</div>
                   <div className="text-gray-900 font-semibold">{t.name}</div>
-                  <div className="text-amber-600 text-xs mt-1 font-medium">📍 {t.centre}</div>
+                  <div className="text-amber-600 text-xs mt-1 font-medium"> {t.centre}</div>
                 </div>
               </AnimatedSection>
             ))}

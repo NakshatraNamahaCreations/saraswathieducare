@@ -169,7 +169,7 @@ export default function Page() {
           <div><div className="font-semibold">Free Demo Class</div><div className="text-white/80 text-xs">No commitment required</div></div>
         </div>
 
-        <div className="max-w-7xl  px-16">
+        <div className="max-w-7xl px-7 sm:px-8 md:px-12 lg:px-16">
           <div className="max-w-3xl">
             <div className="inline-flex items-center gap-2 bg-amber-500/15 border border-amber-500/30 text-amber-400 text-xs font-semibold px-4 py-2 rounded-full mb-6 tracking-widest uppercase"
               style={{ animation: "fadeIn 0.8s ease 0.2s both" }}>
@@ -333,7 +333,7 @@ export default function Page() {
             <div className="flex flex-wrap gap-3 justify-center">
               {centre.nearbyAreas.map((area, i) => (
                 <span key={i} className={`${centre.bgLight} ${centre.borderLight} border ${centre.textAccent} font-semibold text-sm px-4 py-2 rounded-full`}>
-                  📍 {area}
+                   {area}
                 </span>
               ))}
             </div>
@@ -364,7 +364,7 @@ export default function Page() {
                   <div className="font-display text-2xl font-bold text-gray-900 mb-1">{t.score}</div>
                   <div className="text-gray-400 text-sm mb-3">{t.year}</div>
                   <div className="text-gray-800 font-semibold text-sm">{t.name}</div>
-                  <div className="text-amber-600 text-xs mt-1 font-medium">📍 {centre.name} Centre</div>
+                  <div className="text-amber-600 text-xs mt-1 font-medium"> {centre.name} Centre</div>
                 </div>
               </AnimatedSection>
             ))}
@@ -446,7 +446,7 @@ export default function Page() {
                     </div>
                   </div>
                   <button type="submit" className="shine-btn w-full gold-gradient text-white font-bold py-4 rounded-xl mt-5 text-base shadow-xl shadow-amber-300/30 hover:scale-[1.02] transition-transform duration-200">
-                    📅 Book My Free Demo at {centre.name} →
+                     Book My Free Demo at {centre.name} →
                   </button>
                   <p className="text-center text-gray-400 text-xs mt-3">No fees. No commitment. 2-hour response guaranteed.</p>
                 </form>
