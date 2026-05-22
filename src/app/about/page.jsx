@@ -420,7 +420,7 @@ export default function Page() {
                         {/* <p className="text-gray-300 text-sm leading-relaxed">{m.event}</p> */}
 
                         <p
-                          className={`text-gray-300 text-sm leading-relaxed break-words ${!isLeft ? "max-w-[33ch]" : ""
+                          className={`text-gray-300 text-sm leading-relaxed break-words ${!isLeft ? "max-w-[30ch]" : ""
                             }`}
                         >
                           {m.event}
