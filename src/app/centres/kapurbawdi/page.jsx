@@ -476,7 +476,7 @@ export default function Page() {
                   </div>
                   <button type="submit"
                     className="shine-btn w-full gold-gradient text-white font-bold py-4 rounded-xl mt-5 text-base shadow-xl shadow-amber-300/30 hover:scale-[1.02] transition-transform duration-200">
-                    📅 Book My Free Demo at {centre.name} →
+                     Book My Free Demo at {centre.name} 
                   </button>
                   <p className="text-center text-gray-400 text-xs mt-3">
                     No fees. No commitment. 2-hour response guaranteed.

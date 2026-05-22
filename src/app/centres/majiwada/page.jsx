@@ -440,7 +440,7 @@ export default function Page() {
                     </div>
                   </div>
                   <button type="submit" className="shine-btn w-full gold-gradient text-white font-bold py-4 rounded-xl mt-5 text-base shadow-xl shadow-amber-300/30 hover:scale-[1.02] transition-transform duration-200">
-                     Book My Free Demo at {centre.name} →
+                     Book My Free Demo at {centre.name} 
                   </button>
                   <p className="text-center text-gray-400 text-xs mt-3">No fees. No commitment. 2-hour response guaranteed.</p>
                 </form>
@@ -533,7 +533,7 @@ export default function Page() {
               Join Coaching Classes in<br />{centre.name}, Thane Today
             </h2>
             <p className="text-white/85 text-lg mb-10 leading-relaxed">
-              Limited seats at our {centre.name} coaching centre. Book a free demo — no commitment, no pressure.
+              Limited seats at our {centre.name} coaching centre. Book a free demo  no commitment, no pressure.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="#demo-form" className="shine-btn bg-white text-amber-600 font-bold px-8 py-4 rounded-full shadow-2xl hover:scale-105 transition-transform duration-200 text-base">

@@ -601,7 +601,7 @@ export default function Page() {
               Admissions Open<br />for 2026–27 Batch
             </h2>
             <p className="text-white/85 text-lg mb-10 leading-relaxed">
-              Limited seats across all 6 centres. Book a free demo today — no commitment, no pressure.
+              Limited seats across all 6 centres. Book a free demo today  no commitment, no pressure.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="#" className="shine-btn bg-white text-amber-600 font-bold px-8 py-4 rounded-full shadow-2xl hover:scale-105 transition-transform duration-200 text-base">

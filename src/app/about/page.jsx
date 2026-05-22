@@ -53,7 +53,7 @@ const values = [
   {
     icon: "🎯",
     title: "Individual Attention",
-    desc: "Small batches mean every student is seen, heard and helped — not just passed along.",
+    desc: "Small batches mean every student is seen, heard and helped  not just passed along.",
   },
   {
     icon: "🤝",
@@ -129,7 +129,7 @@ export default function Page() {
             </div>
             <h1
               className="font-display text-4xl sm:text-5xl lg:text-5xl text-white leading-[1.1] mb-6"
-              
+
             >
               24 Years of{" "}
               <span className="gold-text">Building Toppers</span>
@@ -139,7 +139,7 @@ export default function Page() {
               className="text-white text-md leading-relaxed max-w-2xl"
               style={{ animation: "fadeIn 0.9s ease 0.5s both" }}
             >
-              From a single classroom to six centres and 10,000+ students — this is the story of Thane's most trusted coaching institute.
+              From a single classroom to six centres and 10,000+ students  this is the story of Thane's most trusted coaching institute.
             </p>
           </div>
         </div>
@@ -194,7 +194,7 @@ export default function Page() {
                   What began as a single coaching class in Thane West grew steadily as results spoke louder than advertising. Parents told other parents. Students brought their siblings. One centre became two, then three, then six.
                 </p>
                 <p>
-                  Today, Saraswati Educare operates six coaching centres across Thane — at <strong className="text-gray-900">Kapurbawdi, Majiwada, Highland Dhokali, Lodha Amara, Kasheli and Gokul Nagar</strong> — serving students from Class 7 through competitive exams. Our founding principle remains unchanged: <em>results through rigour, delivered with care.</em>
+                  Today, Saraswati Educare operates six coaching centres across Thane  at <strong className="text-gray-900">Kapurbawdi, Majiwada, Highland Dhokali, Lodha Amara, Kasheli and Gokul Nagar</strong>  serving students from Class 7 through competitive exams. Our founding principle remains unchanged: <em>results through rigour, delivered with care.</em>
                 </p>
               </div>
             </AnimatedSection>
@@ -241,7 +241,7 @@ export default function Page() {
                 <div className="md:col-span-3 p-10 flex flex-col justify-center">
                   <div className="text-amber-500 text-5xl font-serif leading-none mb-4">"</div>
                   <p className="text-gray-700 leading-relaxed mb-6">
-                    Mr. Dilip Singh founded Saraswati Educare with the conviction that Thane students are as capable as any IIT-city student — they simply needed the right guidance.
+                    Mr. Dilip Singh founded Saraswati Educare with the conviction that Thane students are as capable as any IIT city student  they simply needed the right guidance.
                   </p>
                   <p className="text-gray-600 leading-relaxed text-sm mb-8">
                     An educator by passion and training, Mr. Singh built Saraswati Educare on three principles: rigorous academics, genuine care for every student, and consistent transparency with parents.
@@ -280,18 +280,18 @@ export default function Page() {
                 label: "VISION",
                 icon: "",
                 color: "from-amber-500 to-orange-600",
-                text: "To be the most trusted and results-driven coaching institute in Thane — preparing every student, from Class 7 to JEE Advanced and NEET, with the knowledge, discipline and confidence to achieve their highest potential.",
+                text: "To be the most trusted and results driven coaching institute in Thane  preparing every student, from Class 7 to JEE Advanced and NEET, with the knowledge, discipline and confidence to achieve their highest potential.",
               },
               {
                 label: "MISSION",
                 icon: "",
                 color: "from-blue-500 to-indigo-600",
-                text: "To deliver structured, personalised and academically rigorous coaching that transforms Thane students into board toppers, JEE qualifiers and NEET achievers — within their own neighbourhood, without compromise.",
+                text: "To deliver structured, personalised and academically rigorous coaching that transforms Thane students into board toppers, JEE qualifiers and NEET achievers within their own neighbourhood, without compromise.",
               },
             ].map((item, i) => (
               <AnimatedSection key={i} delay={i * 0.1}>
                 <div className="card-hover relative bg-white/5 border border-white/10 rounded-2xl p-8 h-full group overflow-hidden">
-                  
+
 
                   <div className={`absolute inset-0 bg-gradient-to-br ${item.color} opacity-0 group-hover:opacity-10 transition-opacity duration-300`} />
                   <div className={`inline-block bg-gradient-to-r ${item.color} text-white text-xs font-bold tracking-widest uppercase px-3 py-1 rounded-full mb-5`}>
@@ -338,7 +338,7 @@ export default function Page() {
       </section>
 
 
-      <section className="py-24 bg-gradient-to-b from-gray-50 to-white">
+      <section className="py-24 bg-gradient-to-b from-gray-0 to-white">
         <div className="max-w-7xl mx-auto px-6">
           <AnimatedSection>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
@@ -353,7 +353,7 @@ export default function Page() {
                   At Saraswati Educare, our faculty is our greatest asset. Every teacher on our team is a subject specialist with a minimum of five years of teaching experience, a strong personal result track record, and genuine passion for the subjects they teach.
                 </p>
                 <p className="text-gray-600 leading-relaxed mb-8">
-                  We employ only <strong className="text-gray-900">full-time faculty</strong> — no visiting teachers, no lecture sharing, no compromise on consistency.
+                  We employ only <strong className="text-gray-900">full-time faculty</strong>  no visiting teachers, no lecture sharing, no compromise on consistency.
                 </p>
                 <p className="text-amber-600 text-sm italic border-l-2 border-amber-400 pl-4">
                   Individual faculty profiles with names, qualifications and photos coming soon.
@@ -406,27 +406,35 @@ export default function Page() {
             </div>
           </AnimatedSection>
 
-      
+
           <div className="relative timeline-line">
             {milestones.map((m, i) => {
               const isLeft = i % 2 === 0;
               return (
                 <AnimatedSection key={i} delay={i * 0.07}>
                   <div className={`relative flex items-center mb-10 ${isLeft ? "flex-row" : "flex-row-reverse"} md:flex-row md:flex-none`}>
-                  
+
                     <div className={`w-full md:w-5/12 ${isLeft ? "md:text-right md:pr-10" : "md:text-left md:pl-10 md:ml-auto"}`}>
                       <div className="bg-white/5 border border-white/10 rounded-2xl p-6 hover:bg-white/8 transition-colors duration-200">
                         <div className="font-display text-2xl font-bold gold-text mb-2">{m.year}</div>
-                        <p className="text-gray-300 text-sm leading-relaxed">{m.event}</p>
+                        {/* <p className="text-gray-300 text-sm leading-relaxed">{m.event}</p> */}
+
+                        <p
+                          className={`text-gray-300 text-sm leading-relaxed break-words ${!isLeft ? "max-w-[33ch]" : ""
+                            }`}
+                        >
+                          {m.event}
+                        </p>
+
                       </div>
                     </div>
 
-                    
+
                     <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 w-5 h-5 gold-gradient rounded-full shadow-lg shadow-amber-500/30 items-center justify-center z-10">
                       <div className="w-2 h-2 bg-white rounded-full" />
                     </div>
 
-                  
+
                     <div className="hidden md:block w-5/12" />
                   </div>
                 </AnimatedSection>
@@ -437,7 +445,7 @@ export default function Page() {
           <p className="text-center text-gray-600 text-xs mt-8 italic">
             * Dates and milestones to be verified and updated by client
           </p>
-         
+
         </div>
       </section>
 
@@ -480,10 +488,10 @@ export default function Page() {
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="#" className="shine-btn bg-white text-amber-600 font-bold px-8 py-4 rounded-full shadow-2xl hover:scale-105 transition-transform duration-200 text-base">
-                 Book Your Free Demo
+                Book Your Free Demo
               </a>
               <a href="#" className="bg-white/15 border-2 border-white text-white font-bold px-8 py-4 rounded-full hover:bg-white/25 transition-all duration-200 text-base">
-                 WhatsApp Us
+                WhatsApp Us
               </a>
             </div>
           </AnimatedSection>

@@ -156,7 +156,7 @@ export default function Page() {
             </h1>
             <p className="text-white text-md leading-relaxed max-w-2xl"
               style={{ animation: "fadeIn 0.9s ease 0.5s both" }}>
-              JEE preparation, NEET tips, MHT-CET strategy, board exam guides and parent resources — written by faculty who have been coaching Thane students since 2002.
+              JEE preparation, NEET tips, MHT-CET strategy, board exam guides and parent resources written by faculty who have been coaching Thane students since 2002.
             </p>           
           </div>
         </div>
@@ -367,7 +367,7 @@ export default function Page() {
               Get Study Tips & Exam<br />Guides <span className="gold-text">Directly</span>
             </h2>
             <p className="text-gray-500 mb-8 leading-relaxed text-sm">
-              New articles every week — JEE strategies, NEET tips, MHT-CET updates and board exam guides. Written by our faculty, reviewed for accuracy.
+              New articles every week  JEE strategies, NEET tips, MHT-CET updates and board exam guides. Written by our faculty, reviewed for accuracy.
             </p>
             <div className="flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
               <input
@@ -412,7 +412,7 @@ export default function Page() {
               Ready to Turn Strategy<br />into Results?
             </h2>
             <p className="text-white/85 text-lg mb-10 leading-relaxed">
-              Book a free demo class at any of our 6 Thane centres — and let our faculty guide your child personally.
+              Book a free demo class at any of our 6 Thane centres  and let our faculty guide your child personally.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="#" className="shine-btn bg-white text-amber-600 font-bold px-8 py-4 rounded-full shadow-2xl hover:scale-105 transition-transform duration-200 text-base">

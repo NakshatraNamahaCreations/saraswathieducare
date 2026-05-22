@@ -43,9 +43,9 @@ const resourceCategories = [
     resources: [
       { title: "JEE Mains Previous Year Papers 2018–2025", type: "PDF", size: "24 MB", desc: "Complete question papers with official answer keys for all shifts", tag: "PYQ" },
       { title: "JEE Advanced Previous Year Papers 2018–2025", type: "PDF", size: "18 MB", desc: "Full papers with detailed solutions and marking scheme", tag: "PYQ" },
-      { title: "JEE Mains Formula Sheet — Physics", type: "PDF", size: "2.1 MB", desc: "All key formulas, derivations and constants for JEE Physics", tag: "Formula" },
-      { title: "JEE Mains Formula Sheet — Chemistry", type: "PDF", size: "1.8 MB", desc: "Reaction summaries, name reactions and periodic table data", tag: "Formula" },
-      { title: "JEE Mains Formula Sheet — Mathematics", type: "PDF", size: "2.4 MB", desc: "Formulas, identities and theorem summaries for all JEE Math topics", tag: "Formula" },
+      { title: "JEE Mains Formula Sheet  Physics", type: "PDF", size: "2.1 MB", desc: "All key formulas, derivations and constants for JEE Physics", tag: "Formula" },
+      { title: "JEE Mains Formula Sheet  Chemistry", type: "PDF", size: "1.8 MB", desc: "Reaction summaries, name reactions and periodic table data", tag: "Formula" },
+      { title: "JEE Mains Formula Sheet  Mathematics", type: "PDF", size: "2.4 MB", desc: "Formulas, identities and theorem summaries for all JEE Math topics", tag: "Formula" },
       { title: "Chapter-wise JEE Practice Questions", type: "PDF", size: "15 MB", desc: "600+ questions sorted by chapter and difficulty level", tag: "Practice" },
     ],
   },
@@ -217,7 +217,7 @@ export default function Page() {
               className="text-white text-md leading-relaxed max-w-2xl mb-8"
               style={{ animation: "fadeIn 0.9s ease 0.5s both" }}
             >
-              Previous year papers, formula sheets, NCERT revision notes, practice questions and the 2026 exam deadline calendar — all free from Saraswati Educare for Thane students.
+              Previous year papers, formula sheets, NCERT revision notes, practice questions and the 2026 exam deadline calendar  all free from Saraswati Educare for Thane students.
             </p>
 
           </div>
@@ -245,10 +245,10 @@ export default function Page() {
                 Free Downloads
               </span>
               <h2 className="font-display text-3xl lg:text-5xl text-gray-900 mt-5">
-                Everything Your Child<br />Needs — <span className="gold-text">100% Free</span>
+                Everything Your Child<br />Needs  <span className="gold-text">100% Free</span>
               </h2>
               <p className="text-gray-500 mt-3 max-w-xl mx-auto text-sm">
-                No signup. No paywall. Download directly — previous year papers, formula sheets, notes and practice questions.
+                No signup. No paywall. Download directly  previous year papers, formula sheets, notes and practice questions.
               </p>
             </div>
           </AnimatedSection>
@@ -377,7 +377,7 @@ export default function Page() {
                 Admission Deadlines<br /><span className="gold-text">2026</span>
               </h2>
               <p className="text-gray-500 mt-3 text-sm">
-                Key dates for JEE, NEET, MHT-CET and HSC Board — all in one place.
+                Key dates for JEE, NEET, MHT-CET and HSC Board  all in one place.
               </p>
             </div>
           </AnimatedSection>

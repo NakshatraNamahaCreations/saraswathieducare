@@ -199,7 +199,7 @@ export default function Home() {
                 <span className="gold-text">Saraswati Educare</span>
               </h2>
               <p className="text-gray-500 max-w-2xl mx-auto leading-relaxed">
-                A Legacy of Academic Excellence Since 2002 — over two decades, thousands of families across Thane have trusted us with their children's academic futures.
+                A Legacy of Academic Excellence Since 2002  over two decades, thousands of families across Thane have trusted us with their children's academic futures.
               </p>
             </div>
           </AnimatedSection>

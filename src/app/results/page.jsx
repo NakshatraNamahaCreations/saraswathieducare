@@ -228,7 +228,7 @@ export default function Page() {
               className="text-white text-md leading-relaxed max-w-2xl"
               style={{ animation: "fadeIn 0.9s ease 0.5s both" }}
             >
-              Numbers do not lie. Below is the record of Saraswati Educare students who cracked the exams that matter — compiled from actual results, not marketing materials.
+              Numbers do not lie. Below is the record of Saraswati Educare students who cracked the exams that matter  compiled from actual results, not marketing materials.
             </p>
           </div>
         </div>

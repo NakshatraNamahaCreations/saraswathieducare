@@ -40,7 +40,7 @@ const courses = [
     label: "Class 7 – 10",
     title: "Build the Strongest Academic Foundation in Thane",
     intro:
-      "Designed for students in Class 7, 8, 9 and 10 across CBSE, ICSE and Maharashtra State Board. Our foundation coaching covers Maths, Science, English and Social Science — with a special focus on critical thinking and problem-solving skills.",
+      "Designed for students in Class 7, 8, 9 and 10 across CBSE, ICSE and Maharashtra State Board. Our foundation coaching covers Maths, Science, English and Social Science  with a special focus on critical thinking and problem-solving skills.",
     color: "from-amber-500 to-orange-500",
     bgDark: "from-amber-950/40 to-orange-950/20",
     borderColor: "border-amber-500/30",
@@ -53,7 +53,7 @@ const courses = [
       { label: "Tests", value: "Weekly + Monthly comprehensive" },
     ],
     features: [
-      "Olympiad preparation — NSO, IMO, NTSE",
+      "Olympiad preparation  NSO, IMO, NTSE",
       "Custom printed workbooks + digital resources",
       "Topic-wise chapter tests every week",
       "Personal doubt-clearing sessions",
@@ -138,7 +138,7 @@ const courses = [
     id: "mhtcet",
     tag: "MHT-CET",
     label: "Maharashtra Entrance",
-    title: "MHT-CET Coaching Thane — Best Results in the Locality",
+    title: "MHT-CET Coaching Thane  Best Results in the Locality",
     intro:
       "Maharashtra's state engineering and pharmacy entrance exam. Our dedicated MHT-CET programme covers the Maharashtra State Board Class 11 and 12 syllabus for PCM and PCB with full exam pattern alignment and PYQ analysis.",
     color: "from-violet-500 to-purple-500",
@@ -148,7 +148,7 @@ const courses = [
     icon: "",
     highlights: [
       { label: "Exam", value: "MHT-CET Engineering + Pharmacy" },
-      { label: "Coverage", value: "PCM & PCB — Class 11 + 12" },
+      { label: "Coverage", value: "PCM & PCB  Class 11 + 12" },
       { label: "Pattern", value: "Latest MHT-CET paper alignment" },
       { label: "Options", value: "Integrated or Standalone crash course" },
     ],
@@ -165,7 +165,7 @@ const courses = [
     label: "Class 7 – 10",
     title: "Olympiad Preparation Classes in Thane",
     intro:
-      "For students in Class 7 to 10 who want to compete at the national level. Dedicated preparation for Mathematics and Science Olympiads including NSO, IMO, NTSE and KVPY — sharpening analytical thinking and problem-solving edge.",
+      "For students in Class 7 to 10 who want to compete at the national level. Dedicated preparation for Mathematics and Science Olympiads including NSO, IMO, NTSE and KVPY  sharpening analytical thinking and problem-solving edge.",
     color: "from-yellow-500 to-amber-400",
     bgDark: "from-yellow-950/40 to-amber-950/20",
     borderColor: "border-yellow-500/30",
@@ -188,7 +188,7 @@ const courses = [
 
 const admissionSteps = [
   { step: "01", title: "Book a Free Demo", desc: "Call or WhatsApp us to book a free demo class at your nearest centre." },
-  { step: "02", title: "Attend the Demo", desc: "Attend the demo class — no fees, no obligation, no pressure." },
+  { step: "02", title: "Attend the Demo", desc: "Attend the demo class  no fees, no obligation, no pressure." },
   { step: "03", title: "Fill Admission Form", desc: "If you wish to enrol, fill the admission form at the centre." },
   { step: "04", title: "Pay & Get Your Kit", desc: "Pay the course fee and receive your study kit on Day 1." },
   { step: "05", title: "Start Classes", desc: "Begin attending regular batches within 2 working days." },
@@ -263,7 +263,7 @@ export default function Page() {
               className="text-white text-md leading-relaxed max-w-2xl"
               style={{ animation: "fadeIn 0.9s ease 0.5s both" }}
             >
-              Every stage of your child's academic journey — under one roof, guided by expert faculty, across 6 centres in Thane.
+              Every stage of your child's academic journey  under one roof, guided by expert faculty, across 6 centres in Thane.
             </p>
           </div>
         </div>
@@ -487,7 +487,7 @@ export default function Page() {
               Find the Right Course<br />for Your Child
             </h2>
             <p className="text-white/85 text-lg mb-10 leading-relaxed">
-              Limited seats across all 6 centres. Book a free demo class today — no commitment, no pressure.
+              Limited seats across all 6 centres. Book a free demo class today  no commitment, no pressure.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="#" className="shine-btn bg-white text-amber-600 font-bold px-8 py-4 rounded-full shadow-2xl hover:scale-105 transition-transform duration-200 text-base">
