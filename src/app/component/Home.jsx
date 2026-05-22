@@ -379,7 +379,7 @@ export default function Home() {
               Secure Your Child's Spot in<br />Thane's Most Trusted Coaching
             </h2>
             <p className="text-white/85 text-lg mb-10 max-w-xl mx-auto leading-relaxed">
-              Limited seats available across all 6 centres. Book a free demo class today — no commitment, no pressure.
+              Limited seats available across all 6 centres. Book a free demo class today no commitment, no pressure.
             </p>
             <div className="flex flex-wrap justify-center gap-4">
               <a href="#" className="bg-white text-amber-600 font-bold px-8 py-4 rounded-full shadow-2xl hover:scale-105 transition-transform duration-200 text-base">
